@@ -1,0 +1,19 @@
+{
+    "name": "matrix-particle-sim",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "devDependencies": {
+        "vite": "^5.0.0"
+    },
+    "dependencies": {
+        "three": "^0.160.0",
+        "@mediapipe/hands": "^0.4.16",
+        "@mediapipe/camera_utils": "^0.3.16"
+    }
+}
